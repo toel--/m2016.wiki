@@ -7,5 +7,5 @@ For example, to create a menu with one "Logga in" row:
      {"id":"mnuLogin","label":"Logga in","function":doMenuLogin}
      ];
 
-The **id** value is used to identify the row element, the **label** is the string shown in the menu row, **function ** is the function to call when the menu row is clicked on.
+The **id** value is used to identify the row element, the **label** is the string shown in the menu row, **function** is the function to call when the menu row is clicked on.
 
