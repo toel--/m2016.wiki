@@ -9,3 +9,5 @@ Then create the function called when clicking on the menu row:
     }
 
 This will populate the main page holder with the content fetch from the backend with id "welcome"
+
+call the function enableEditable to allow online editing of the content.
