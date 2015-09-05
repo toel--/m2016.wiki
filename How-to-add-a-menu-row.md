@@ -1,4 +1,5 @@
 The menu is populated by the methods populateMenuGuest and populateMenuMember.
+populateMenuGuest is for population the menu before user login and populateMenuMember is for after user login.
 
 To add a row in the menu, add a row in the menu data.
 For example, to create a menu with one "Logga in" row:
